@@ -1,0 +1,26 @@
+.Card {
+  width: 260px;
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  background-color: #cabebe;
+  box-shadow: 3px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.Card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover; /**fits the image on the specified mesurements without distortion**/
+}
+
+.Card h2 {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  font-family: "Roboto", sans-serif;
+}
+
+.Card p {
+  color: #555;
+  
+}

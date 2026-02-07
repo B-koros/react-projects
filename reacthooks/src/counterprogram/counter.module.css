@@ -1,0 +1,34 @@
+.counter {
+  background-color: #e3e9f1;
+
+  margin: 20px auto;
+  border-radius: 9px;
+  height: auto;
+  text-align: center;
+}
+.display {
+  color: #065f46;
+  font-size: 6rem;
+  font-weight: bolder;
+}
+button {
+  margin: 20px;
+  padding: 10px;
+  font-size: 2rem;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  font-family: "Times New Roman";
+  display: inline-flex;
+}
+.increment {
+  background-color: #22c55e;
+  color: #525150;
+}
+.reset {
+  background-color: rgb(222, 222, 99);
+}
+.decrement {
+  background-color: #ef4444;
+  color: white;
+}

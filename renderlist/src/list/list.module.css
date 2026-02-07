@@ -1,0 +1,47 @@
+.Content {
+  background-color: rgb(203, 200, 200);
+  border-radius: 10px;
+  margin: 20px auto; /* 👈 centers it */
+  width: 80%; /* or any fixed width like 600px */
+  box-shadow: 3px 3px 10px black;
+  color: rgb(51, 68, 22);
+}
+
+.Content h1 {
+  color: rgb(110, 65, 65);
+  text-align: center;
+  font-size: 3rem;
+  font-family: "Arial", sans-serif;
+  font-weight: bolder;
+  padding: 5px;
+}
+.Content h2 {
+  color: rgb(36, 68, 9);
+  text-align: center;
+  font-size: 2rem;
+  font-family: "Times New Roman" sans-serif;
+  font-weight: bolder;
+  padding: 5px;
+}
+.Content li {
+  padding: 10px;
+  font-size: 1.5rem;
+}
+
+/* shared styles */
+.high,
+.low {
+  width: 300px;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+.high {
+  background-color: rgb(158, 158, 223);
+  margin: 20px auto;
+}
+.low {
+  background-color: rgb(228, 156, 143);
+  margin: 20px auto;
+}
