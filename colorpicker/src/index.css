@@ -1,0 +1,35 @@
+body {
+  font-family: "Arial", sans-serif;
+}
+.Color-picker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1 {
+  margin: 50px;
+  font-size: 3rem;
+}
+.color-Display {
+  width: 300px;
+  height: 400px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid grey;
+  margin-bottom: 25px;
+  transition: 0.25s ease;
+}
+label {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+input[type="color"] {
+  width: 75px;
+  height: 50px;
+  padding: 5px;
+  border-radius: 10px;
+  border: 3px solid #640d14;
+}
