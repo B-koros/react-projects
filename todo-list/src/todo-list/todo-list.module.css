@@ -1,0 +1,102 @@
+body {
+  background-color: #dee2e6;
+  font-family: "Times New Roman", sans-serif;
+  color: rgb(209, 204, 204);
+}
+.Content {
+  background-color: #023047;
+  border-radius: 10px;
+  width: 70%;
+  text-align: left;
+  padding: 10px;
+  color: white;
+  margin-top: 100px;
+}
+.Content h1 {
+  text-align: center;
+  font-weight: bolder;
+  color: rgb(165, 162, 162);
+  font-size: 4rem;
+}
+.Content input {
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px;
+  border: 2px solid hsl(0, 0%, 60%);
+  font-size: 2rem;
+  color: #c77dff;
+}
+.Addbtn {
+  border-radius: 10px;
+  background-color: #a7c957;
+  border: none;
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: "Time New Roman";
+  padding: 10px;
+  cursor: pointer;
+}
+.Addbtn:hover {
+  background-color: grey;
+  color: hsl(80, 10%, 83%);
+}
+.deletebtn {
+  background-color: hsl(0, 0%, 50%);
+  color: white;
+  margin: 10px;
+  padding: 5px;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.deletebtn:hover {
+  background-color: rgb(241, 7, 7);
+  color: hsl(0, 27%, 94%);
+}
+.moveupbtn {
+  background-color: #ffb700;
+  color: white;
+  margin: 10px;
+  padding: 5px;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.moveupbtn:hover {
+  background-color: hsl(0, 0%, 80%);
+  color: hsl(0, 0%, 40%);
+}
+.movedownbtn {
+  background-color: #ffb700;
+  color: white;
+  margin: 10px;
+  padding: 5px;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.movedownbtn:hover {
+  background-color: hsl(0, 0%, 80%);
+  color: hsl(0, 0%, 40%);
+}
+ol {
+  padding: none;
+  color: none;
+}
+li {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: rgb(207, 202, 202);
+  color: #4a5759;
+  border-radius: 9px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+}
+.text {
+  flex: 1;
+}
